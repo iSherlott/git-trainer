@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portfólio — Seu Nome</title>
+  <style>
+    :root{--bg:#f7f7f8;--card:#ffffff;--accent:#0b74de;--text:#222}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;line-height:1.4;margin:0;background:var(--bg);color:var(--text);padding:32px}
+    .wrap{max-width:820px;margin:0 auto}
+    header{display:flex;align-items:center;gap:16px}
+    .avatar{width:88px;height:88px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#6fb3ff);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:28px}
+    h1{margin:0;font-size:20px}
+    p.lead{margin:6px 0 18px;color:#444}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 1px 0 rgba(0,0,0,0.04);margin-bottom:14px}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    .tag{background:#eef6ff;color:var(--accent);padding:6px 10px;border-radius:999px;font-size:13px}
+    ul{margin:8px 0 0;padding-left:20px}
+    a{color:var(--accent);text-decoration:none}
+    footer{font-size:13px;color:#666;margin-top:18px}
+    @media (max-width:520px){body{padding:20px}.avatar{width:68px;height:68px;font-size:22px}}
+  </style>
+</head>
+<body>  
+  <div class="wrap">
+    <header>
+      <div class="avatar">SN</div>
+      <div>
+        <h1>Seu Nome — Desenvolvedor Front‑end</h1>
+        <p class="lead">Crio interfaces simples e acessíveis. Foco em HTML semântico, CSS limpo e experiências leves.</p>
+        <div class="tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">Acessibilidade</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="card" aria-labelledby="sobre">
+      <h2 id="sobre">Sobre</h2>
+      <p>Sou um desenvolvedor que gosta de construir páginas estáticas e projetos pequenos que priorizam desempenho e clareza. Trabalho com design responsivo e boas práticas de marcação.</p>
+    </section>
+
+    <section class="card" aria-labelledby="projetos">
+      <h2 id="projetos">Projetos (seleção)</h2>
+      <ul>
+        <li><strong>Projeto A</strong> — Página institucional simples (HTML/CSS). <a href="#">ver</a></li>
+        <li><strong>Projeto B</strong> — Landing page responsiva. <a href="#">ver</a></li>
+        <li><strong>Projeto C</strong> — Pequeno componente acessível. <a href="#">ver</a></li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="skills">
+      <h2 id="skills">Skills</h2>
+      <p>HTML semântico · CSS moderno (Flexbox, Grid) · Performance básica · SEO on‑page · A11y</p>
+    </section>
+
+    <section class="card" aria-labelledby="contato">
+      <h2 id="contato">Contato</h2>
+      <p>email: <a href="mailto:seu@email.com">seu@email.com</a></p>
+      <p>GitHub: <a href="https://github.com/seu-usuario" target="_blank" rel="noopener">github.com/seu-usuario</a></p>
+    </section>
+
+    <footer>
+      <p>Arquivo simples e 100% local. Abra `portfolio.html` no navegador para ver.</p>
+    </footer>
+  </div>
+</body>
+</html>
